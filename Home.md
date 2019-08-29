@@ -3,7 +3,7 @@ Welcome to the BehavioursDragDropDemo wiki!
 This demo's purpose is to show how _drag and drop_ can be used without violating MVVM principles by using behaviours.
 Along with that, we use a "PopUp" (not in the sense of a Primitive) to let the user choose the quantity of the selected item in the left-hand side list.
 
-To make `Behaviours` work with drag and drop functions which pass a FrameworkElement and a DrangEventArgs Argument to the delegate, we introduce a new class 
+To make `Behaviours` work with drag and drop functions which pass a FrameworkElement and a DrangEventArgs argument to the delegate, we introduce a new class 
 ```csharp
   public class DropEventParameters
         {
